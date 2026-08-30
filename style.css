@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.clock-card {
+  background: #1e293b;
+  padding: 30px 50px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  border: 1px solid #334155;
+}
+
+.time-display {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #38bdf8;
+  letter-spacing: 2px;
+}
+
+.date-display {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #94a3b8;
+}
